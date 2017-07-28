@@ -13,6 +13,18 @@ SOFEA can be considered a synonym of Single Page Application. Why?
   
 Notice that this way we don't underuse the client and don't overload the server side.
 
+```
+Attention: do not confuse style architecture with framework. SOFEA or SPA is a style architecture, while some frameworks as React or Angular implements this style architecture.
+```
+
+**Some benefits of SOFEA:**
+
+- **Scalability**: service has less work and simply processes the business logic.
+- **Better user response and low latency**: after the app is download, just data travels.
+- **Organized programming model**: It's possible to have a team just for the client-side and another for the server-side. In this project, for example, I began developing the server-side, and in the end I developed the client side.
+- **Interoperability**: easy integration with many platforms. Clients don't matter for the service language.
+- **Higher ROI is possible**: you can reuse more services.
+
 # References
 
 - www.algaworks.com.br
