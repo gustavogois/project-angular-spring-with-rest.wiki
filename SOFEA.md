@@ -2,7 +2,7 @@
 
 In this architecture, all presentation logic, all rendering, are on client, not in the server. 
 In a traditional architecture, all the html´s, javascripts and CSS´s, besides other elements, are downloaded from the server for the client, many times. In a SOFEA architecture, all these downloads are done only one time, in the first time. From this moment on, these elements will no longer be trafficked between client and server, only the datas will be.
-All communication with server are treated with web services (REST or SOAP). In this project we'll use REST.  
+All communication with server are treated with web services ([REST](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/REST) or SOAP). In this project we'll use [REST](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/REST).  
 
 ![SOFEA](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/images/sofea.png)
 
