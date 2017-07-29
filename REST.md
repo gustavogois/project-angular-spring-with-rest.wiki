@@ -1,3 +1,5 @@
+First of all, if you think that Web Services, REST and SOAP are the same thing, or, if you don't know very well what are the differences, read [this]() before.
+
 **Fundamental REST Principles**
 
 - Client-Server Communication: all applications built in the RESTful style must also be client-server in principle.
