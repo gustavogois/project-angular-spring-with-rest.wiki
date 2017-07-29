@@ -1,6 +1,6 @@
 Web Services is one way of systems integration. There are some other, you can read [here](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/Systems-Integration) if you want. Through this technology, one application can invoke another application to execute simple or complex tasks, even that these applications use different technologies, like languages or environments. That is, Web Services makes their resources available so that any client application can operate and extract the resources provided by the Web Service.
 
-And REST and SOAP? Do you know that REST should not be compared with SOAP? Unfortunately, there are a lot of misinformation and misconceptions around Web Services, Rest and SOAP. Let´s see.
+And REST and SOAP? Do you know that REST should not be compared with SOAP? It makes more sense compare SOAP with HTTP... Unfortunately, there are a lot of misinformation and misconceptions around Web Services, Rest and SOAP. Let´s see.
 
 First of all, **SOAP is a protocol while REST is a style architecture**. The main difference between SOAP and REST is the degree of coupling between client and server implementations. A SOAP client works like a custom desktop application, tightly coupled to the server. There's a rigid contract between client and server, and everything is expected to break if either side changes anything. You need constant updates following any change, but it's easier to ascertain if the contract is being followed
 
