@@ -19,10 +19,10 @@ Attention: do not confuse style architecture with framework. SOFEA or SPA is a s
 
 **Some benefits of SOFEA:**
 
-- **Scalability**: service has less work and simply processes the business logic.
-- **Better user response and low latency**: after the app is download, just data travels.
-- **Organized programming model**: It's possible to have a team just for the client-side and another for the server-side. In this project, for example, I began developing the server-side, and in the end I developed the client side.
-- **Interoperability**: easy integration with many platforms. Clients don't matter for the service language.
+- **More organized programming model**: It's possible to have a team just for the client-side and another for the server-side. In this project, for example, I began developing the server-side, and in the end I developed the client side.
+- **Scalability**: service has less work and simply processes the business logic. The backend is stateless, that is, is much more easier increase server's quantity, for example.
+- **Better user response and low latency (better user experience)**: after the app is download, just data travels.
+- **Interoperability**: easy integration with many platforms. Clients don't matter for the service language. In this example, you can use any other client (Java, Android, ...) you prefer: we won't have any change in our server!
 - **Higher ROI is possible**: you can reuse more services.
 
 # References
