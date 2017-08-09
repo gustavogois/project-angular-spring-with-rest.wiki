@@ -1,5 +1,7 @@
 First of all, if you think that Web Services, REST and SOAP are the same thing, or, if you don't know very well what are the differences, read [this](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/Understanding-the-differences-between-Web-Services,-REST-and-SOAP) before.
 
+If you want more specif details about Rest, you can view [here]().
+
 **Fundamental REST Principles**
 
 - Client-Server Communication: all applications built in the RESTful style must also be client-server in principle.
