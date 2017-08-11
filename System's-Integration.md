@@ -1,4 +1,4 @@
-# Systems Integration
+# System's Integration
 
 There are some ways of systems integration:
 
