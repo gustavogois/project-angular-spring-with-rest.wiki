@@ -6,8 +6,6 @@ First of all, **SOAP is a protocol while REST is a style architecture**. The mai
 
 A REST client is more like a browser. It's a generic client that knows how to use a protocol and standardized methods, and an application has to fit inside that. You don't violate the protocol standards by creating extra methods, you leverage on the standard methods and create the actions with them on your media type. If done right, there's less coupling, and changes can be dealt with more gracefully. A client is supposed to enter a REST service with zero knowledge of the API, except for the entry point and the media type. In SOAP, the client needs previous knowledge on everything it will be using, or it won't even begin the interaction.
 
-You can see more details about REST [here](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/REST).
-
 # References
 
 - https://stackoverflow.com/questions/19884295/soap-vs-rest-differences
