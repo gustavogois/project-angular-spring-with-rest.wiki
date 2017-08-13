@@ -3,6 +3,7 @@
 - backend: Spring Boot, Spring Framework (MVC, Data JPA)
     - Spring initializr: https://start.spring.io/
     - Postman: API Testing
+    - Flyway: database migration
 - MySQL
 - Security: HTTPS, Token and OAuth 2 (password flow)
 
@@ -17,6 +18,8 @@
     - spring-boot-devtools: automatic deploy
     - spring-boot-starter-test
     - spring-boot-maven-plugin
+    - mysql
+    - flyway
 
 *Note: maven is already built into the project, so you do not need to have maven installed to run the project*
 
@@ -28,3 +31,7 @@
 ## Database connection
 
 ```\resources\application.properties```
+
+### Flyway (DB Migration)
+
+- create ```db\migration``` under ```resources```
