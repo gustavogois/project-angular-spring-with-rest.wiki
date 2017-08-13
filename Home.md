@@ -20,4 +20,7 @@
 
 *Note: maven is already built into the project, so you do not need to have maven installed to run the project*
 
-## ```pt.gois.algaworks.algamoneyapi.AlgamoneyApiApplication``` - criada para inicializar a nossa aplicação.
+## Sources and Annotations
+
+- ```pt.gois.algaworks.algamoneyapi.AlgamoneyApiApplication``` - created to start our application.
+    - ```@SpringBootApplication``` - embeds several annotations, such as ```@EnableAutoConfiguration``` (checks the dependencies and execute the downloads), ```@ComponentScan``` (**scan all classes under this**)
