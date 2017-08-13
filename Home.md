@@ -17,4 +17,4 @@
     - spring-boot-starter-test
     - spring-boot-maven-plugin
 
-Note: maven is already built into the project, so you do not need to have maven installed to run the project
+*Note: maven is already built into the project, so you do not need to have maven installed to run the project*
