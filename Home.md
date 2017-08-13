@@ -1,4 +1,4 @@
-# Macro Architecture / Tools
+# [Environment: Architecture / Tools]
 
 - backend: Spring Boot, Spring Framework (MVC, Data JPA)
     - Spring initializr: https://start.spring.io/
