@@ -1,3 +1,0 @@
-REST is a kind of [system's integration](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/Systems-Integration). REST isn't a framework or something like that, is not something that you can download and install. REST is an architecture, a set of concepts, patterns, rules, that you can apply in the build of your project. 
-
-If you want more specif details about Rest, you can view [here](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/REST-details).
