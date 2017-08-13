@@ -24,3 +24,7 @@
 
 - ```pt.gois.algaworks.algamoneyapi.AlgamoneyApiApplication``` - created to start our application.
     - ```@SpringBootApplication``` - embeds several annotations, such as ```@EnableAutoConfiguration``` (checks the dependencies and execute the downloads), ```@ComponentScan``` (**scan all classes under this**)
+
+## Database connection
+
+```\resources\application.properties```
