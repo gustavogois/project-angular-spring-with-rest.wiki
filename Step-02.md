@@ -7,3 +7,6 @@
         - ```@RestController``` - indicates that it is a REST controller, providing several facilities in the return of the methods
         - ```@RequestMapping("/categoria")``` - maps the request 
         - ```@GetMapping``` - maps the HTTP Method for this request 
+
+# Testing (Postman)
+- localhost:8080/categorias with GET
