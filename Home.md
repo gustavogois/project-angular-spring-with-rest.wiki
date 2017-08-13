@@ -10,7 +10,8 @@
 
 # Spring configuration
 
-- Dependencies (Spring Initializer): Web, JPA, DevTools 
+## Dependencies
+- Spring Initializer: Web, JPA, DevTools 
     - spring-boot-starter-data-jpa: offers many facilities to JPA Configuration
     - spring-boot-starter-web: offers built-in tomcat
     - spring-boot-devtools: automatic deploy
@@ -18,3 +19,5 @@
     - spring-boot-maven-plugin
 
 *Note: maven is already built into the project, so you do not need to have maven installed to run the project*
+
+## ```pt.gois.algaworks.algamoneyapi.AlgamoneyApiApplication``` - criada para inicializar a nossa aplicação.
