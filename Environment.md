@@ -7,4 +7,4 @@
 - Tools:
     - Spring initializr to create the project: https://start.spring.io/
     - Postman: API Testing
-    - Flyway: database migration
+    - Flyway: database migration (Maven Install)
