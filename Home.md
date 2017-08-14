@@ -9,4 +9,5 @@
 - Step 03: Register a category
 
 - Step 04: Find by code
-    - API Testing: http://localhost:8080/categorias/13 with GET
+     - 4.1: if categoria is null, return 404 NOT FOUND. Otherwise, return categoria.
+     - API Testing: http://localhost:8080/categorias/13 with GET
