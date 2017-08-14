@@ -11,3 +11,4 @@
 - Step 05: Validating unknown attributes
 - Step 06: Handle Exceptions
 - Step 07: Validating invalid values with bean validation
+- Step 08: Register a Person
