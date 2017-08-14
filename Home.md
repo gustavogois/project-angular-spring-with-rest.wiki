@@ -11,3 +11,5 @@
 - Step 04: Find by code
      - 4.1: if categoria is null, return 404 NOT FOUND. Otherwise, return categoria.
      - API Testing: http://localhost:8080/categorias/13 with GET
+
+- Step 05: Validating unknown attributes
