@@ -6,6 +6,7 @@
 
 - [Step 02: Consulting with GET](https://github.com/gustavogois/project-angular-spring-with-rest/wiki/Step-02---consulting-with-GET)
 
-- Step 03: Returning registered category in body response
+- Step 03: Register a category
 
 - Step 04: Find by code
+    - API Testing: http://localhost:8080/categorias/13 with GET
