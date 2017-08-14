@@ -10,3 +10,4 @@
      - API Testing: http://localhost:8080/categorias/13 with GET
 - Step 05: Validating unknown attributes
 - Step 06: Handle Exceptions
+- Step 07: Validating invalid values with bean validation
