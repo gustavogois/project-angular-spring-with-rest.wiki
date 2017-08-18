@@ -14,3 +14,4 @@
 - Step 08: Register a Person
 - Step 09: Using events to add header location
 - Step 10: Deleting Person
+- Step 11: Update Person with Put
