@@ -13,3 +13,4 @@
 - Step 07: Validating invalid values with bean validation
 - Step 08: Register a Person
 - Step 09: Using events to add header location
+- Step 10: Deleting Person
