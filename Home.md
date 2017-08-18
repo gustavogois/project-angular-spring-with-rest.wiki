@@ -15,3 +15,4 @@
 - Step 09: Using events to add header location
 - Step 10: Deleting Person
 - Step 11: Update Person with Put
+    - Step 11.1 Update partial (active property)
