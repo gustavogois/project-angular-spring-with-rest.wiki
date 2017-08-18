@@ -16,3 +16,5 @@
 - Step 10: Deleting Person
 - Step 11: Update Person with Put
     - Step 11.1 Update partial (active property)
+- Step 12: Create Accounts Entries 
+    - Step 12.1: Drop database + Create Database + Create Table + Data
