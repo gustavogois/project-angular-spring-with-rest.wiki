@@ -22,3 +22,4 @@
 - Step 13: Find and List Accounts Entries
     - Step 13.1: Java 8 X Hibernate Configuration + Local Date Configuration (pom.xml) and a better presentation of date in Postman (application.properties)
     - Step 13.2: Usage of commons-lang3 of appache to print cause root exception for developer
+    - Step 13.3: Using Bean Validation (NotNull)
