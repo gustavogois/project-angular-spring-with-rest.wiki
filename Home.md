@@ -24,3 +24,4 @@
     - Step 13.2: Usage of commons-lang3 of appache to print cause root exception for developer
     - Step 13.3: Using Bean Validation (NotNull)
 - Step 14: Validating inactive Person in Account Entries creation
+- Step 15: Implementando a pesquisa de lançamento com metadados
