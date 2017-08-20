@@ -19,3 +19,5 @@
 - Step 12: Create Accounts Entries 
     - Step 12.1: **Drop database** + Create Database + Create Table + Data
     - Step 12.2: Lancamento Entity
+- Step 13: Find and List Accounts Entries
+    - Step 13.1: Java 8 X Hibernate Configuration + Local Date Configuration (pom.xml) and a better presentation of date in Postman (application.properties)
