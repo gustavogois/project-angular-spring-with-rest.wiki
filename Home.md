@@ -18,3 +18,4 @@
     - Step 11.1 Update partial (active property)
 - Step 12: Create Accounts Entries 
     - Step 12.1: **Drop database** + Create Database + Create Table + Data
+    - Step 12.2: Lancamento Entity
