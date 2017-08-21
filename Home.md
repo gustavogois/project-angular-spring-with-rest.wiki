@@ -26,3 +26,4 @@
 - Step 14: Validating inactive Person in Account Entries creation
 - Step 15: Implementando a pesquisa de lançamento com metadados
 - Step 16: Exclusão de lançamentos
+- Step 17: Implementando a paginação de lançamentos
